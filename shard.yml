@@ -1,0 +1,10 @@
+name: ara5146
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Retrogaming Organizer — retrogaming organizer with cards, collections, records and shared responsibilities (ARA 5146, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5146:
+    main: src/main.cr
