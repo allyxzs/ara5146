@@ -1,0 +1,33 @@
+{
+ "n": 5146,
+ "name": "Retrogaming Organizer",
+ "function": "retrogaming organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ff79c6",
+ "layout": "quest",
+ "port": 51460,
+ "defaults": [
+  34.0,
+  8.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  25.5,
+  2.55,
+  28.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (retro sessions)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"34\" width=\"76\" height=\"52\" rx=\"10\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"6\"/><path d=\"M40 52 v16 M32 60 h16\" stroke=\"#ff79c6\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"74\" cy=\"54\" r=\"5\" fill=\"#ff79c6\"/><circle cx=\"86\" cy=\"66\" r=\"5\" fill=\"#ff79c6\"/></svg>"
+}
